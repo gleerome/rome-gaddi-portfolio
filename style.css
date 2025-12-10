@@ -192,11 +192,13 @@ nav ul li a:hover {
     background-color: #00A36C; /* Green hover for project buttons */
 }
 /* 5. Contact Section Styling */
+/* Add or adjust this rule in style.css */
 .contact-section {
-    padding: 80px 10%;
-    max-width: 1200px;
-    margin: 0 auto;
-    text-align: center;
+    /* Increase vertical padding, especially at the bottom */
+    padding: 80px 10% 120px 10%; 
+    /* Force a higher minimum height to accommodate different screen sizes */
+    min-height: 550px; 
+    background-color: #f7f7f7;
 }
 
 .contact-form-container {
@@ -386,6 +388,62 @@ footer {
 .work-details li {
     margin-bottom: 8px;
 }
+/* --- REFLECTIONS SECTION STYLING --- */
+.reflections-section {
+    padding: 60px 10%;
+    background-color: #f9f9f9; /* Light background for contrast */
+    text-align: center;
+}
+
+.reflections-section h2 {
+    color: #00A36C; /* Green heading for hierarchy */
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.reflection-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: left;
+    line-height: 1.6;
+    font-size: 16px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.reflection-content p {
+    margin-bottom: 20px;
+}
+
+/* --- WORK CARD IMAGE STYLING --- */
+.project-images {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    display: flex; /* Allows images to sit side-by-side */
+    gap: 15px;
+    flex-wrap: wrap; /* Important: makes images stack on mobile */
+    justify-content: center;
+}
+
+.project-images img {
+    max-width: 100%; /* Ensures they don't exceed container width */
+    height: auto;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    flex: 1 1 300px; /* Allows images to grow but wrap cleanly */
+}
+
+.image-caption {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-top: 10px;
+}
+
 
 /* =========================================
    RESPONSIVE DESIGN (FOR PHONES AND TABLETS)
@@ -430,4 +488,6 @@ footer {
         flex-direction: column;
         gap: 5px;
     }
+    
+    
 }
