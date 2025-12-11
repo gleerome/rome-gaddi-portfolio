@@ -140,9 +140,12 @@ nav ul li a:hover {
     color: #333;
 }
 
+/* 5. Projects Section Styling (Updated to use Flexbox) */
+/* This is better for centering the odd-numbered last card */
 .project-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Creates a responsive 2-column layout */
+    display: flex; /* SWITCH TO FLEXBOX */
+    flex-wrap: wrap; /* Allows cards to wrap to the next line */
+    justify-content: center; /* THIS GUARANTEES THE LAST CARD IS CENTERED */
     gap: 30px;
 }
 
@@ -453,6 +456,7 @@ footer {
 #contact {
     scroll-margin-top: 80px; /* Add space equal to header height + some padding */
 }
+
 
 
 /* =========================================
