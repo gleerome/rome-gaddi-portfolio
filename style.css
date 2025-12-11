@@ -457,7 +457,23 @@ footer {
     scroll-margin-top: 80px; /* Add space equal to header height + some padding */
 }
 
+/* --- SOCIAL LINKS STYLING --- */
+.social-links {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 15px;
+}
 
+.social-links a {
+    color: #333; /* Default icon color */
+    font-size: 28px; /* Size of the icons */
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #00A36C; /* Highlight icons in your GREEN theme on hover */
+}
 
 /* =========================================
    RESPONSIVE DESIGN (FOR PHONES AND TABLETS)
